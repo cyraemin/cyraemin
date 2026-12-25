@@ -1,0 +1,6 @@
+{
+  "name": "Markfolio",
+  "description": "Design and export a custom GitHub profile README.md for your special username/username repository with live preview, templates, badges, and stats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
