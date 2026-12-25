@@ -178,9 +178,12 @@ export function generateReadmeMarkdown(config: ProfileConfig): string {
   // 2. Typing SVG & Subtitle
   const introParts: string[] = [];
   if (config.enableTyping && config.typingLines.some((l) => l.trim())) {
-    const encodedLines = encodeTypingLines(config.typingLines);
+    const validLines = config.typingLines.map((l) => l.trim()).filter(Boolean);
+    const maxLen = Math.max(...validLines.map((l) => l.length), 24);
+    const svgWidth = Math.max(860, Math.min(1100, maxLen * 15 + 120));
+    const encodedLines = encodeTypingLines(validLines);
     const colorHex = palette.primary.replace('#', '');
-    const typingUrl = `https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=1000&color=${colorHex}&center=${centered ? 'true' : 'false'}&vCenter=true&width=640&lines=${encodedLines}`;
+    const typingUrl = `https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1000&color=${colorHex}&center=${centered ? 'true' : 'false'}&vCenter=true&width=${svgWidth}&lines=${encodedLines}`;
     introParts.push(
       `<a href="https://github.com/${username}">\n  <img src="${typingUrl}" alt="Typing intro" />\n</a>`
     );

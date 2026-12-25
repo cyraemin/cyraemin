@@ -179,9 +179,9 @@ export const DEFAULT_PROFILE: ProfileConfig = {
   pronouns: '',
   availability: 'Exploring Deep Learning · Practicing DSA · Ex-AWS SBCL',
   typingLines: [
-    '2nd-year cse (ai & ml) at amity university, jharkhand',
+    '2nd-year cse (ai & ml) · amity university',
     'exploring deep learning · practicing dsa',
-    'turning dreams into working things, with a poetic touch',
+    'turning dreams into code & quiet poetry',
   ],
   enableTyping: true,
   bioBullets: [

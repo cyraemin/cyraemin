@@ -15,7 +15,7 @@ import {
 } from './types/profile';
 import { generateReadmeMarkdown } from './utils/generateMarkdown';
 
-const STORAGE_KEY = 'markfolio_profile_v8';
+const STORAGE_KEY = 'markfolio_profile_v9';
 const THEME_KEY = 'markfolio_theme_v1';
 
 function loadInitialProfile(): ProfileConfig {
