@@ -42,8 +42,8 @@ function escapeBadgePart(str: string): string {
 
 function buildTechBadge(item: TechItem): string {
   const label = escapeBadgePart(item.name);
-  const logo = encodeURIComponent(item.skillIconId === 'ts' ? 'typescript' : item.skillIconId === 'js' ? 'javascript' : item.skillIconId === 'py' ? 'python' : item.skillIconId === 'postgres' ? 'postgresql' : item.skillIconId === 'nodejs' ? 'nodedotjs' : item.skillIconId === 'nextjs' ? 'nextdotjs' : item.skillIconId === 'tailwind' ? 'tailwindcss' : item.skillIconId === 'vue' ? 'vuedotjs' : item.skillIconId === 'cs' ? 'csharp' : item.skillIconId === 'cpp' ? 'cplusplus' : item.skillIconId === 'sklearn' ? 'scikitlearn' : item.skillIconId === 'aws' ? 'amazonwebservices' : item.skillIconId === 'gcp' ? 'googlecloud' : item.skillIconId === 'vscode' ? 'visualstudiocode' : item.skillIconId === 'githubactions' ? 'githubactions' : item.skillIconId);
-  return `![${item.name}](https://img.shields.io/badge/${label}-${item.badgeColor}?style=for-the-badge&logo=${logo}&logoColor=${item.textColor})`;
+  const logo = encodeURIComponent(item.skillIconId === 'ts' ? 'typescript' : item.skillIconId === 'js' ? 'javascript' : item.skillIconId === 'py' ? 'python' : item.skillIconId === 'html' ? 'html5' : item.skillIconId === 'postgres' ? 'postgresql' : item.skillIconId === 'nodejs' ? 'nodedotjs' : item.skillIconId === 'nextjs' ? 'nextdotjs' : item.skillIconId === 'tailwind' ? 'tailwindcss' : item.skillIconId === 'vue' ? 'vuedotjs' : item.skillIconId === 'cs' ? 'csharp' : item.skillIconId === 'cpp' ? 'cplusplus' : item.skillIconId === 'sklearn' ? 'scikitlearn' : item.skillIconId === 'aws' ? 'amazonwebservices' : item.skillIconId === 'gcp' ? 'googlecloud' : item.skillIconId === 'vscode' ? 'visualstudiocode' : item.skillIconId === 'githubactions' ? 'githubactions' : item.skillIconId);
+  return `<img src="https://img.shields.io/badge/${label}-${item.badgeColor}?style=for-the-badge&logo=${logo}&logoColor=${item.textColor}" alt="${item.name}" />`;
 }
 
 function buildSocialBadges(config: ProfileConfig, badgeColor: string): string[] {
@@ -52,19 +52,19 @@ function buildSocialBadges(config: ProfileConfig, badgeColor: string): string[] 
   const ghUser = safeUsername(config.username);
 
   items.push(
-    `[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/${ghUser})`
+    `<a href="https://github.com/${ghUser}"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>`
   );
 
   if (s.linkedin.trim()) {
     const handle = cleanHandle(s.linkedin).replace(/^in\//, '');
     items.push(
-      `[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/${handle})`
+      `<a href="https://www.linkedin.com/in/${handle}/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>`
     );
   }
   if (s.twitter.trim()) {
     const handle = cleanHandle(s.twitter);
     items.push(
-      `[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/${handle})`
+      `<a href="https://x.com/${handle}"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>`
     );
   }
   if (s.website.trim()) {
@@ -72,47 +72,47 @@ function buildSocialBadges(config: ProfileConfig, badgeColor: string): string[] 
     const isPoetrySite = /cyra-emin|canva/i.test(href);
     const label = isPoetrySite ? 'Poetry' : 'Portfolio';
     items.push(
-      `[![${label}](https://img.shields.io/badge/${label}-${badgeColor}?style=for-the-badge&logo=${isPoetrySite ? 'feather' : 'googlechrome'}&logoColor=white)](${href})`
+      `<a href="${href}"><img src="https://img.shields.io/badge/${label}-${badgeColor}?style=for-the-badge&logo=${isPoetrySite ? 'feather' : 'googlechrome'}&logoColor=white" alt="${label}" /></a>`
     );
   }
   if (s.email.trim()) {
     items.push(
-      `[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:${s.email.trim()})`
+      `<a href="mailto:${s.email.trim()}"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>`
     );
   }
   if (s.youtube.trim()) {
     const handle = cleanHandle(s.youtube);
     items.push(
-      `[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@${handle})`
+      `<a href="https://youtube.com/@${handle}"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>`
     );
   }
   if (s.discord.trim()) {
     items.push(
-      `![Discord](https://img.shields.io/badge/Discord-${encodeURIComponent(s.discord.trim())}-5865F2?style=for-the-badge&logo=discord&logoColor=white)`
+      `<img src="https://img.shields.io/badge/Discord-${encodeURIComponent(s.discord.trim())}-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />`
     );
   }
   if (s.devto.trim()) {
     const handle = cleanHandle(s.devto);
     items.push(
-      `[![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/${handle})`
+      `<a href="https://dev.to/${handle}"><img src="https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="Dev.to" /></a>`
     );
   }
   if (s.medium.trim()) {
     const handle = cleanHandle(s.medium);
     items.push(
-      `[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@${handle})`
+      `<a href="https://medium.com/@${handle}"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>`
     );
   }
   if (s.instagram.trim()) {
     const handle = cleanHandle(s.instagram);
     items.push(
-      `[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/${handle})`
+      `<a href="https://instagram.com/${handle}"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>`
     );
   }
   if (s.buymeacoffee.trim()) {
     const handle = cleanHandle(s.buymeacoffee);
     items.push(
-      `[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/${handle})`
+      `<a href="https://buymeacoffee.com/${handle}"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy Me a Coffee" /></a>`
     );
   }
 
