@@ -289,6 +289,7 @@ export const DEFAULT_PROFILE: ProfileConfig = {
     medium: '',
     instagram: '',
     buymeacoffee: '',
+    substack: 'cyraemin11',
   },
   stats: {
     showProfileViews: true,

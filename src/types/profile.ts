@@ -78,6 +78,7 @@ export interface SocialLinks {
   medium: string;
   instagram: string;
   buymeacoffee: string;
+  substack: string;
 }
 
 export interface StatsOptions {

@@ -857,6 +857,7 @@ export function EditorSidebar({
                 ['devto', 'Dev.to', 'username'],
                 ['medium', 'Medium', 'username'],
                 ['instagram', 'Instagram', 'username'],
+                ['substack', 'Substack', 'handle (e.g. cyraemin11)'],
                 ['buymeacoffee', 'Buy Me a Coffee', 'username'],
               ] as const
             ).map(([key, label, placeholder]) => (

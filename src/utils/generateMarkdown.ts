@@ -109,6 +109,12 @@ function buildSocialBadges(config: ProfileConfig, badgeColor: string): string[] 
       `<a href="https://instagram.com/${handle}"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>`
     );
   }
+  if (s.substack.trim()) {
+    const handle = cleanHandle(s.substack).replace(/^@/, '');
+    items.push(
+      `<a href="https://substack.com/@${handle}"><img src="https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack" /></a>`
+    );
+  }
   if (s.buymeacoffee.trim()) {
     const handle = cleanHandle(s.buymeacoffee);
     items.push(

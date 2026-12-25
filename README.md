@@ -121,6 +121,7 @@
   <a href="https://github.com/cyraemin"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/tamsil-sameera-32873a3ba/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://cyra-emin.my.canva.site/"><img src="https://img.shields.io/badge/Poetry-f472b6?style=for-the-badge&logo=feather&logoColor=white" alt="Poetry" /></a>
+  <a href="https://substack.com/@cyraemin11"><img src="https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Substack" /></a>
   <a href="mailto:tamsilsamira@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 

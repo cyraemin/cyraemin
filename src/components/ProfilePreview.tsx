@@ -233,6 +233,10 @@ export function ProfilePreview({
       entries.push({ label: 'Medium', color: '#12100E', text: '#ffffff', href: `https://medium.com/@${config.socials.medium.trim().replace(/^@/, '')}` });
     if (config.socials.instagram.trim())
       entries.push({ label: 'Instagram', color: '#E4405F', text: '#ffffff', href: `https://instagram.com/${config.socials.instagram.trim().replace(/^@/, '')}` });
+    if (config.socials.substack.trim()) {
+      const handle = config.socials.substack.trim().replace(/^@/, '').replace(/^https?:\/\/substack\.com\/@?/i, '').replace(/\/+$/, '');
+      entries.push({ label: 'Substack', color: '#FF6719', text: '#ffffff', href: `https://substack.com/@${handle}` });
+    }
     if (config.socials.buymeacoffee.trim())
       entries.push({
         label: 'Buy Me a Coffee',
