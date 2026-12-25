@@ -11,7 +11,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1000&color=ff9ec6&center=true&vCenter=true&width=860&lines=2nd-year+cse+(ai+%26+ml)+%C2%B7+amity+university;exploring+deep+learning+%C2%B7+practicing+dsa;turning+dreams+into+code+%26+quiet+poetry" alt="Typing intro" />
 </a>
 
-2nd-year B.Tech CSE (AI & ML) student at Amity University, Jharkhand — exploring Deep Learning, practicing DSA, writing poetry & vibe coding.
 
 <sub>2nd-Year CSE (AI & ML) · Amity University, Jharkhand · Ranchi, Jharkhand</sub>
 
